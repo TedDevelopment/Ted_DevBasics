@@ -1,0 +1,6 @@
+return {
+    EnableAntiTheft = true,
+
+    RestrictedVehicles = {
+    }
+}

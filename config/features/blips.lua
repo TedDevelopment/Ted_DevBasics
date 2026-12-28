@@ -1,0 +1,6 @@
+return {
+    EnableCustomBlips = true,
+    
+    Blips = {
+    }
+}
